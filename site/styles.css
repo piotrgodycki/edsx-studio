@@ -1526,6 +1526,49 @@ img {
 	color: var(--muted);
 }
 
+.setup-team {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+	gap: 28px 40px;
+	align-items: center;
+	margin-top: 16px;
+	padding: 28px;
+}
+
+.setup-team h3 {
+	font-size: 22px;
+	line-height: 1.25;
+}
+
+.setup-team p {
+	margin-top: 10px;
+	color: var(--text-2);
+}
+
+.setup-team-file {
+	margin: 0;
+	padding: 16px 18px;
+	border: 1px solid var(--line);
+	border-radius: 10px;
+	background: var(--ink);
+	font: 13px/1.7 "Geist Mono", ui-monospace, monospace;
+	color: var(--paper);
+	overflow-x: auto;
+}
+
+.setup-team-file .file-name {
+	display: block;
+	margin-bottom: 8px;
+	color: var(--muted);
+}
+
+@media (max-width: 760px) {
+	.setup-team {
+		grid-template-columns: minmax(0, 1fr);
+		padding: 22px;
+	}
+}
+
 .setup-more {
 	margin-top: 28px;
 	font-size: 17px;
