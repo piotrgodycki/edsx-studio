@@ -48,6 +48,7 @@
     <table>
       <tr><th>You want to</th><th>Open</th><th>Usually done by</th></tr>
       <tr><td><a href="#connect">Connect GitHub, your agent and Figma</a></td><td>Settings, Connections</td><td>Everyone, once</td></tr>
+      <tr><td><a href="#team">Share one setup with the whole team</a></td><td>Project settings</td><td>DEV, once</td></tr>
       <tr><td><a href="#build">Build a block from a design or from words</a></td><td>Chat, or Blocks</td><td>Anyone</td></tr>
       <tr><td><a href="#review">Review a draft and change it</a></td><td>Drafts in review</td><td>Anyone</td></tr>
       <tr><td><a href="#qa">Report what is wrong</a></td><td>A review, or Blocks</td><td>QA</td></tr>
@@ -89,6 +90,10 @@
     <p><strong>Figma limits how often a design can be read.</strong> On the free plan, or with a View seat, that is up to 20 reads a month, by token and by the agent’s connection alike. The plan of the team that owns the file counts, not yours. When the limit is reached, export the frame as a PNG or SVG and use the file. <a href="https://help.figma.com/hc/en-us/articles/8085703771159">Figma’s guide to tokens</a></p>
     <h3>Your site’s content and your tracker</h3>
     <p>These are per project, in <strong>Project settings</strong>: where pages are edited (Document Authoring or AEM with the Universal Editor), and Jira or Azure DevOps as the tracker. For AEM you sign in with your Adobe ID from the studio.</p>
+
+    <h2 id="team">Share one setup with the whole team</h2>
+    <p>Create the config in code and share it with the entire team. Set the project up once, then choose <strong>Share</strong> in <strong>Project settings</strong>. The studio opens a pull request that adds <code>.studio.json</code> to the repository. Once it is merged, everyone who opens the project has the same default agent, ticket key, tracker, issue templates, content link or environments, RUM domain and linked repositories.</p>
+    <p>From then on a change to these settings is a pull request too: it works on your computer at once, and for the team after the merge. Tokens, keys and your Jira email stay on your computer.</p>
 
     <h2 id="build">Build a block</h2>
     <p>You need a project and an agent. The block starts as a draft on your computer. Nothing reaches GitHub yet.</p>
