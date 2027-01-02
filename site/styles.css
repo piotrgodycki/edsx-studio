@@ -1527,6 +1527,8 @@ img {
 }
 
 .setup-team {
+	border-color: #ff5a3633;
+	background: radial-gradient(120% 140% at 100% 50%, #ff5a3614, transparent 60%), var(--surface);
 	display: grid;
 	grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
 	gap: 28px 40px;
@@ -1545,21 +1547,77 @@ img {
 	color: var(--text-2);
 }
 
+.setup-team-roles {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 18px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.setup-team-roles li {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 5px 11px 5px 8px;
+	border: 1px solid #8fdcae33;
+	border-radius: 999px;
+	background: #8fdcae12;
+	font-size: 14px;
+	color: #8fdcae;
+}
+
+.setup-team-roles svg {
+	width: 14px;
+	height: 14px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+}
+
 .setup-team-file {
+	border: 1px solid #ff5a3640;
+	border-radius: 12px;
+	background: var(--ink);
+	box-shadow: 0 0 60px #ff5a361f;
+	overflow: hidden;
+}
+
+.file-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding: 10px 16px;
+	border-bottom: 1px solid var(--line);
+	font: 13px/1.4 "Geist Mono", ui-monospace, monospace;
+}
+
+.file-name {
+	color: var(--accent-soft);
+}
+
+.file-state {
+	color: #8fdcae;
+}
+
+.setup-team-file pre {
 	margin: 0;
 	padding: 16px 18px;
-	border: 1px solid var(--line);
-	border-radius: 10px;
-	background: var(--ink);
 	font: 13px/1.7 "Geist Mono", ui-monospace, monospace;
-	color: var(--paper);
+	color: var(--muted);
 	overflow-x: auto;
 }
 
-.setup-team-file .file-name {
-	display: block;
-	margin-bottom: 8px;
-	color: var(--muted);
+.json-key {
+	color: var(--accent-soft);
+}
+
+.json-text {
+	color: #e5b454;
 }
 
 @media (max-width: 760px) {

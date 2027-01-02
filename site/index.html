@@ -466,12 +466,16 @@
         <div>
           <h3>Create the config in code and share it with the entire team</h3>
           <p>One person sets the project up. Share, in Project settings, adds <code>.studio.json</code> to the repository by pull request. Once it is merged, everyone who opens the project has the same agent, tracker, ticket key and environments. Tokens stay on each person’s computer.</p>
+          <ul class="setup-team-roles" aria-label="Everyone gets the same setup"><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 5"/></svg>Manager</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 5"/></svg>DEV</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 5"/></svg>QA</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 5"/></svg>DevOps</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 5"/></svg>Author</li></ul>
         </div>
-        <pre class="setup-team-file" aria-label="An example .studio.json"><span class="file-name">.studio.json</span>{
-  "model": { "agent": "claude" },
-  "ticketKey": "STUDIO",
-  "rumDomain": "www.example.com"
+        <div class="setup-team-file">
+          <div class="file-bar"><span class="file-name">.studio.json</span><span class="file-state">In the repository</span></div>
+          <pre aria-label="An example .studio.json">{
+  <span class="json-key">"model"</span>: { <span class="json-key">"agent"</span>: <span class="json-text">"claude"</span> },
+  <span class="json-key">"ticketKey"</span>: <span class="json-text">"STUDIO"</span>,
+  <span class="json-key">"rumDomain"</span>: <span class="json-text">"www.example.com"</span>
 }</pre>
+        </div>
       </div>
       <p class="setup-more"><a href="guide.html">Read the full guide for teams</a>, with the GitHub rules that keep approval with developers.</p>
       <p class="setup-more"><a href="how-to.html">See how to use the studio</a>, task by task, from connecting Figma to a release.</p>
