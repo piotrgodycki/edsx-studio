@@ -462,6 +462,17 @@
           <p>Connect Claude and GitHub in Settings, add your repository and choose your role. A short tour shows you around.</p>
         </li>
       </ol>
+      <div class="card setup-team">
+        <div>
+          <h3>Create the config in code and share it with the entire team</h3>
+          <p>One person sets the project up. Share, in Project settings, adds <code>.studio.json</code> to the repository by pull request. Once it is merged, everyone who opens the project has the same agent, tracker, ticket key and environments. Tokens stay on each person’s computer.</p>
+        </div>
+        <pre class="setup-team-file" aria-label="An example .studio.json"><span class="file-name">.studio.json</span>{
+  "model": { "agent": "claude" },
+  "ticketKey": "STUDIO",
+  "rumDomain": "www.example.com"
+}</pre>
+      </div>
       <p class="setup-more"><a href="guide.html">Read the full guide for teams</a>, with the GitHub rules that keep approval with developers.</p>
       <p class="setup-more"><a href="how-to.html">See how to use the studio</a>, task by task, from connecting Figma to a release.</p>
     </section>

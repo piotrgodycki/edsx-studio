@@ -7,6 +7,7 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [Unreleased]
 
 ### Added
+- The site says that the config is created in code and shared with the entire team: a card under the setup steps with an example `.studio.json`, and a section on the How to page (STUDIO-622)
 - The site says the idea behind the studio: everyone is full stack. One person takes a change from the first words to a pull request, even without knowing how to code, and a developer approves it (STUDIO-610)
 - **Clear the cache** on the CDN screen, for a published change that doesn't show yet. Paste the links from the browser, one a line, up to 20 at a time. A published page in Sites has a *Clear cache* button too (STUDIO-608)
   - Hard works on every site through Edge Delivery. The card then says whether the site's domain serves the new version
